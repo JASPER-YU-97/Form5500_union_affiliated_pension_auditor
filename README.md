@@ -51,7 +51,7 @@ rows.
 | Distinct auditors              |           513 |                 943 |                   8,934 |
 | Top-10 auditor share (%)       |          39.7 |                31.1 |                    19.0 |
 
-![Figure 1 — audit scope, fees and auditor concentration](fig_summary.svg)
+![Figure 1 — audit scope, fees and auditor concentration](fig_summary.png)
 
 - **Scope.** 91.8% of multiemployer plans report no limited-scope election (29 CFR 2520.103-8 /
   103-12), against 15.5% of CB single-employer plans and 7.7% of other single-employer plans.
