@@ -1,0 +1,1 @@
+## Streams one plan-year of the DOL bulk files (no third-party packages, only the standard library),  builds a plan-level panel that joins the main Form 5500 with Schedule H (auditor, opinion, fees),  Schedule R (funding) and Schedule C
